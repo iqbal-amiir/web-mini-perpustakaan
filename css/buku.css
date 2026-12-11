@@ -1,0 +1,21 @@
+.book-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.book-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+
+    /* background-color: white;  */
+    /* border-radius: 16px;
+    overflow: scroll; */
+}
+
+img {
+    border: 1px solid;
+    border-radius: 20px;
+    margin: 20px;
+}

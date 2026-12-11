@@ -1,0 +1,67 @@
+.hero, .stats, .quote, .multiquotes {
+    background-color: azure;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.5);
+}
+
+.hero {
+    display: flex;
+    gap: 40px;
+    border-radius: 20px;
+    margin: 2rem;
+    padding: 1.5rem;
+}
+
+.hero h3 {
+    font-size: 30px;
+}
+
+.hero p {
+    text-align: justify;
+    font-size: 15px;
+    padding: 1rem 0;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    font-size: 16px;
+    border-radius: 20px;
+    margin: 2rem;
+    padding: 0.5rem;
+}
+
+.stats h3, .stats p {
+    margin: 1rem;
+}
+
+.quote {
+    font-style: italic;
+    text-align: justify;
+    font-size: 16px;
+    border-radius: 20px;
+    margin: 2rem;
+    padding: 1.5rem;
+}
+
+.multiquotes {
+    font-style: italic;
+    text-align: justify;
+    font-size: 16px;
+    border-radius: 20px;
+    margin: 2rem;
+    padding: 1.5rem;
+}
+
+.quote-author {
+    padding-bottom: 1rem;
+    color: #8A8A8A;    
+}
+
+.quote-original {
+    color: #2F3E46;
+}
+
+.quote-translation {
+    color: #7A5C3E;
+}
